@@ -1,0 +1,47 @@
+{
+  "name": "teachers-connect",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "migrate-images": "tsx scripts/migrate-images.ts",
+    "migrate-update-media": "tsx scripts/migrate-update-media.ts",
+    "migrate-initiative-images": "tsx scripts/migrate-initiative-images.ts",
+    "migrate-cover-image": "tsx scripts/migrate-cover-image.ts",
+    "migrate-conclave-promo-images": "tsx scripts/migrate-conclave-promo-images.ts",
+    "migrate-conclave-featured-images": "tsx scripts/migrate-conclave-featured-images.ts",
+    "restore-conclave-image-sets": "tsx scripts/restore-conclave-image-sets.ts",
+    "migrate-emerald-gold-images": "tsx scripts/migrate-emerald-gold-images.ts",
+    "migrate-dark-green-conclave-images": "tsx scripts/migrate-dark-green-conclave-images.ts",
+    "migrate-homepage-media": "tsx scripts/migrate-homepage-media.ts",
+    "migrate-guru-vandanam-gallery": "tsx scripts/migrate-guru-vandanam-gallery.ts",
+    "migrate-teachers-connect-logo": "tsx scripts/migrate-teachers-connect-logo.ts",
+    "migrate-registration-qr": "tsx scripts/migrate-registration-qr.ts",
+    "migrate-zee-news-logo": "tsx scripts/migrate-zee-news-logo.ts",
+    "migrate-premium-panel-background": "tsx scripts/migrate-premium-panel-background.ts",
+    "migrate-event-cover": "tsx scripts/migrate-event-cover.ts",
+    "migrate-event-panel-background": "tsx scripts/migrate-event-panel-background.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.7.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "cloudinary": "^2.7.0",
+    "googleapis": "^166.0.0",
+    "qrcode": "^1.5.4",
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
