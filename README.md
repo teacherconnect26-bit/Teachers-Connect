@@ -122,8 +122,8 @@ After each implementation stage, run:
 ## 5. Deploy to Vercel
 
 1. Push the project to a Git provider.
-2. Import it in Vercel.
-3. Add the six variables from `.env.example` under **Project Settings → Environment Variables**.
+2. Import it in Vercel, keep **Root Directory** set to the repository root, and use the Next.js framework preset.
+3. Add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` under **Project Settings → Environment Variables**. Add the Cloudinary credentials if enabling image uploads.
 4. Deploy.
 5. In Supabase **Authentication → URL Configuration**, add `https://your-domain.vercel.app/**` to redirect URLs and set the site URL to the production origin.
 6. Sign in at `/edit/login` and verify that saving updates the public pages.

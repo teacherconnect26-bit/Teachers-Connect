@@ -6,6 +6,7 @@ import RegistrationPopup from "@/components/registration-popup";
 import { cloudinarySrc } from "@/lib/cloudinary-url";
 
 export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 export default async function Home() {
   const content = await getSiteContent();

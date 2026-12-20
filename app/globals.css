@@ -1,4 +1,6 @@
 :root {
+  --font-cormorant: Georgia, "Times New Roman", serif;
+  --font-manrope: Arial, Helvetica, sans-serif;
   --ink: #102a58;
   --green: #163b78;
   --dark: #092b63;
